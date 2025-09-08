@@ -1,0 +1,48 @@
+.body-col {
+  background-color: #24353f;
+}
+.main-font {
+  font-family: "Titillium Web", sans-serif;
+}
+.info-col {
+  color: #17a2b8;
+}
+span{
+  color: #dc3545;
+}
+#exampleInputName::placeholder,
+#exampleInputEmail::placeholder,
+#exampleInputPassword::placeholder,
+#exampleInputPassword2::placeholder,
+#exampleInputEmail2::placeholder {
+  color: #95aaa6;
+  opacity: 1;
+}
+
+.form-control:focus {
+  background-color: #24353f;
+  box-shadow: 0 0 0 0;
+}
+.fs-40 {
+  font-size: 40px;
+}
+.line-height-48 {
+  line-height: 48px;
+}
+
+p a:hover {
+  text-decoration: underline !important;
+}
+#signUpBtn.btn:hover,
+#logInBtn.btn:hover {
+  background-color: #17a2b8;
+  color: azure;
+}
+#signUpBtn,
+#logInBtn {
+  border: 1px solid #17a2b8;
+}
+#logOutBtn:hover {
+  background-color: #dbb330;
+  color: azure !important;
+}
